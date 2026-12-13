@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="240" viewBox="0 0 1000 240" role="img" aria-labelledby="title desc">
+  <title id="title">7omm1 — Desarrollo web e interfaces</title>
+  <desc id="desc">Banner oscuro con una estrella turquesa.</desc>
+  <rect width="1000" height="240" rx="16" fill="#0d1117"/>
+  <text x="54" y="64" fill="#67e8f9" font-family="Arial, sans-serif" font-size="15" font-weight="bold" letter-spacing="4">DESARROLLO WEB · INTERFACES · LINUX</text>
+  <text x="54" y="132" fill="#f0f6fc" font-family="Arial, sans-serif" font-size="56" font-weight="bold">Hola, soy 7omm1</text>
+  <rect x="55" y="153" width="170" height="3" rx="1.5" fill="#22d3ee"/>
+  <text x="54" y="195" fill="#b1bac4" font-family="Arial, sans-serif" font-size="18" letter-spacing="1">PHP · Laravel · QML · Linux</text>
+  <path d="M875 40 L888 101 L949 114 L888 127 L875 188 L862 127 L801 114 L862 101 Z" fill="#22d3ee"/>
+  <circle cx="954" cy="56" r="4" fill="#67e8f9"/>
+</svg>
