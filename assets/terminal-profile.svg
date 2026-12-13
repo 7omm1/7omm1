@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="250" viewBox="0 0 1000 250" role="img" aria-labelledby="title">
+<title id="title">7omm1 — desarrollo web y Linux</title>
+<rect width="1000" height="250" rx="16" fill="#111827"/>
+<rect x="1" y="1" width="998" height="248" rx="15" fill="none" stroke="#334155"/>
+<path d="M1 46h998" stroke="#334155"/>
+<circle cx="27" cy="23" r="5" fill="#fb7185"/><circle cx="46" cy="23" r="5" fill="#fbbf24"/><circle cx="65" cy="23" r="5" fill="#4ade80"/>
+<text x="500" y="29" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="14">~/7omm1</text>
+<text x="58" y="102" fill="#34d399" font-family="monospace" font-size="18">❯ <tspan fill="#cbd5e1">whoami</tspan></text>
+<text x="58" y="157" fill="#f8fafc" font-family="monospace" font-size="48" font-weight="bold">7omm1<tspan fill="#34d399">_</tspan></text>
+<text x="59" y="202" fill="#a5b4c9" font-family="monospace" font-size="17">web / interfaces / linux</text>
+<path d="M745 91l-34 32 34 32M839 91l34 32-34 32M810 78l-30 90" fill="none" stroke="#34d399" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

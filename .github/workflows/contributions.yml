@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [.github/workflows/snake.yml]
+    paths: [.github/workflows/contributions.yml]
 
 permissions:
   contents: write
@@ -15,15 +15,15 @@ jobs:
   generate:
     runs-on: ubuntu-latest
     steps:
-      - name: Generar animación
-        uses: Platane/snk/svg-only@v3
+      - name: Crear gráfico animado
+        uses: Sur1ive/contribution-fx@v1
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
-      - name: Publicar animación
-        uses: crazy-max/ghaction-github-pages@v4
+            dist/contribution-circuit.svg?theme=circuit&palette=ocean
+            dist/contribution-circuit-dark.svg?theme=circuit&palette=ocean&mode=dark
+      - name: Publicar gráfico
+        uses: crazy-max/ghaction-github-pages@v5
         with:
           target_branch: output
           build_dir: dist

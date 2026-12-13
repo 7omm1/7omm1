@@ -1,4 +1,4 @@
-![7omm1 — Desarrollo web, interfaces y Linux](assets/banner.svg)
+![7omm1 — Desarrollo web, interfaces y Linux](assets/terminal-profile.svg)
 
 <div align="center">
 
@@ -40,7 +40,7 @@ Construyo aplicaciones web y experimento con interfaces de escritorio personaliz
 ### Contribuciones
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/7omm1/7omm1/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/7omm1/7omm1/output/github-contribution-grid-snake.svg">
-  <img alt="Animación de una serpiente recorriendo mis contribuciones de GitHub" src="https://raw.githubusercontent.com/7omm1/7omm1/output/github-contribution-grid-snake.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/7omm1/7omm1/output/contribution-circuit-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/7omm1/7omm1/output/contribution-circuit.svg">
+  <img alt="Gráfico animado de mis contribuciones, con un efecto de circuito" src="https://raw.githubusercontent.com/7omm1/7omm1/output/contribution-circuit.svg">
 </picture>
