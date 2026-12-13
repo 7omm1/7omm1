@@ -37,8 +37,10 @@ Construyo aplicaciones web y experimento con interfaces de escritorio personaliz
 
 ---
 
-### Actividad de este mes
+### Contribuciones
 
-![Contribuciones de GitHub durante el mes actual](assets/monthly-activity.svg)
-
-<sub>La tarjeta se actualiza diariamente mediante GitHub Actions, una vez publicado el repositorio.</sub>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/7omm1/7omm1/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/7omm1/7omm1/output/github-contribution-grid-snake.svg">
+  <img alt="Animación de una serpiente recorriendo mis contribuciones de GitHub" src="https://raw.githubusercontent.com/7omm1/7omm1/output/github-contribution-grid-snake.svg">
+</picture>
