@@ -2,9 +2,9 @@
 
 <div align="center">
 
-**Desarrollo web · Ciberseguridad · Linux**
+**Desarrollo web · Interfaces · Linux**
 
-Construyo aplicaciones web, exploro la seguridad de aplicaciones y experimento con interfaces de escritorio personalizadas para Linux.
+Construyo aplicaciones web y experimento con interfaces de escritorio personalizadas para Linux.
 
 [GitHub](https://github.com/7omm1) · [Explorar repositorios](https://github.com/7omm1?tab=repositories)
 
