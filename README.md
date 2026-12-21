@@ -55,10 +55,10 @@ Me interesa crear herramientas útiles y cuidar tanto lo que ocurre detrás de u
 ### Lo que encontrarás aquí
 
 ```text
-📦 Aplicaciones web       Plataformas, paneles y herramientas
-🔐 Seguridad              Laboratorios y casos de estudio
-🖥️ Linux                  Configuraciones e interfaces de escritorio
-🛠️ Experimentos           Ideas y proyectos en evolución
+Aplicaciones web          Plataformas, paneles y herramientas
+Seguridad               Laboratorios y casos de estudio
+Linux                     Configuraciones e interfaces de escritorio
+Experimentos           Ideas y proyectos en evolución
 ```
 
 ---
@@ -68,13 +68,13 @@ Me interesa crear herramientas útiles y cuidar tanto lo que ocurre detrás de u
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🖥️ Quickshell Dots</h3>
+      <h3>Quickshell Dots</h3>
       <p>Un escritorio para Hyprland con barra, paneles, lanzador y tema de inicio de sesión.</p>
       <p><strong>QML · Quickshell · Linux</strong></p>
       <a href="https://github.com/7omm1/quickshell-dots">Ver proyecto →</a>
     </td>
     <td width="50%" valign="top">
-      <h3>🤝 VoluntMatch</h3>
+      <h3>VoluntMatch</h3>
       <p>Una plataforma de voluntariado con paneles para organizaciones, voluntarios y administración.</p>
       <p><strong>PHP · Laravel</strong></p>
       <a href="https://github.com/7omm1/voluntmatch">Ver proyecto →</a>
@@ -82,7 +82,7 @@ Me interesa crear herramientas útiles y cuidar tanto lo que ocurre detrás de u
   </tr>
   <tr>
     <td colspan="2" valign="top">
-      <h3>🔐 VMatch</h3>
+      <h3>VMatch</h3>
       <p>Una plataforma de voluntariado acompañada de un caso de estudio de seguridad y un laboratorio de vulnerabilidades.</p>
       <p><strong>PHP · Laravel · Seguridad</strong></p>
       <a href="https://github.com/7omm1/Vmatch">Ver proyecto →</a>
@@ -93,6 +93,17 @@ Me interesa crear herramientas útiles y cuidar tanto lo que ocurre detrás de u
 Puedes encontrar más código y proyectos en la pestaña de [repositorios](https://github.com/7omm1?tab=repositories).
 
 ---
+
+### Actividad en GitHub
+
+<div align="center">
+
+<img height="170" alt="Estadísticas de GitHub de 7omm1" src="https://github-readme-stats.vercel.app/api?username=7omm1&show_icons=true&hide_border=true&bg_color=111827&title_color=34d399&text_color=cbd5e1&icon_color=34d399" />
+<img height="170" alt="Lenguajes más utilizados en los repositorios públicos de 7omm1" src="https://github-readme-stats.vercel.app/api/top-langs/?username=7omm1&layout=compact&hide_border=true&bg_color=111827&title_color=34d399&text_color=cbd5e1" />
+
+<img alt="Gráfico de actividad de GitHub de 7omm1" src="https://github-readme-activity-graph.vercel.app/graph?username=7omm1&bg_color=111827&color=34d399&line=34d399&point=cbd5e1&area=true&hide_border=true" />
+
+</div>
 
 ### Contribuciones
 
