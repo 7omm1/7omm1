@@ -37,16 +37,16 @@ Me interesa crear herramientas útiles y cuidar tanto lo que ocurre detrás de u
 
 **Desarrollo web**
 
-![PHP](https://img.shields.io/badge/PHP-181825?style=for-the-badge&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-181825?style=for-the-badge&logo=laravel&logoColor=FF6B6B)
-![JavaScript](https://img.shields.io/badge/JavaScript-181825?style=for-the-badge&logo=javascript)
+![PHP](https://img.shields.io/badge/PHP-17111f?style=for-the-badge&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-17111f?style=for-the-badge&logo=laravel&logoColor=c4b5d9)
+![JavaScript](https://img.shields.io/badge/JavaScript-17111f?style=for-the-badge&logo=javascript&logoColor=c4b5d9)
 
 **Escritorio y herramientas**
 
-![QML](https://img.shields.io/badge/QML-181825?style=for-the-badge&logo=qt&logoColor=41CD52)
-![Hyprland](https://img.shields.io/badge/Hyprland-181825?style=for-the-badge&logo=hyprland&logoColor=58E1FF)
-![Linux](https://img.shields.io/badge/Linux-181825?style=for-the-badge&logo=linux&logoColor=white)
-![Git](https://img.shields.io/badge/Git-181825?style=for-the-badge&logo=git)
+![QML](https://img.shields.io/badge/QML-17111f?style=for-the-badge&logo=qt&logoColor=c4b5d9)
+![Hyprland](https://img.shields.io/badge/Hyprland-17111f?style=for-the-badge&logo=hyprland&logoColor=c4b5d9)
+![Linux](https://img.shields.io/badge/Linux-17111f?style=for-the-badge&logo=linux&logoColor=white)
+![Git](https://img.shields.io/badge/Git-17111f?style=for-the-badge&logo=git&logoColor=c4b5d9)
 
 </div>
 
@@ -55,10 +55,10 @@ Me interesa crear herramientas útiles y cuidar tanto lo que ocurre detrás de u
 ### Lo que encontrarás aquí
 
 ```text
-Aplicaciones web          Plataformas, paneles y herramientas
-Seguridad               Laboratorios y casos de estudio
-Linux                     Configuraciones e interfaces de escritorio
-Experimentos           Ideas y proyectos en evolución
+Aplicaciones web    Plataformas, paneles y herramientas
+Seguridad           Laboratorios y casos de estudio
+Linux               Configuraciones e interfaces de escritorio
+Experimentos        Ideas y proyectos en evolución
 ```
 
 ---
@@ -98,10 +98,10 @@ Puedes encontrar más código y proyectos en la pestaña de [repositorios](https
 
 <div align="center">
 
-<img height="170" alt="Estadísticas de GitHub de 7omm1" src="https://github-readme-stats.vercel.app/api?username=7omm1&show_icons=true&hide_border=true&bg_color=111827&title_color=34d399&text_color=cbd5e1&icon_color=34d399" />
-<img height="170" alt="Lenguajes más utilizados en los repositorios públicos de 7omm1" src="https://github-readme-stats.vercel.app/api/top-langs/?username=7omm1&layout=compact&hide_border=true&bg_color=111827&title_color=34d399&text_color=cbd5e1" />
+<img height="170" alt="Estadísticas de GitHub de 7omm1" src="https://github-readme-stats.vercel.app/api?username=7omm1&show_icons=true&hide_border=true&bg_color=17111f&title_color=b9a2d4&text_color=e2d9eb&icon_color=b9a2d4" />
+<img height="170" alt="Lenguajes más utilizados en los repositorios públicos de 7omm1" src="https://github-readme-stats.vercel.app/api/top-langs/?username=7omm1&layout=compact&hide_border=true&bg_color=17111f&title_color=b9a2d4&text_color=e2d9eb" />
 
-<img alt="Gráfico de actividad de GitHub de 7omm1" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=7omm1&amp;bg_color=111827&amp;color=34d399&amp;line=34d399&amp;point=cbd5e1&amp;area=true&amp;hide_border=true" />
+<img alt="Gráfico de actividad de GitHub de 7omm1" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=7omm1&amp;bg_color=17111f&amp;color=b9a2d4&amp;line=b9a2d4&amp;point=e2d9eb&amp;area=true&amp;hide_border=true" />
 
 </div>
 

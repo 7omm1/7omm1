@@ -20,8 +20,8 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/contribution-circuit.svg?theme=circuit&palette=ocean
-            dist/contribution-circuit-dark.svg?theme=circuit&palette=ocean&mode=dark
+            dist/contribution-circuit.svg?theme=circuit&palette=purple
+            dist/contribution-circuit-dark.svg?theme=circuit&palette=purple&mode=dark
       - name: Publicar gráfico
         uses: crazy-max/ghaction-github-pages@v5
         with:
