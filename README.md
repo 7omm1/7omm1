@@ -1,17 +1,5 @@
 ![7omm1 — Apolo en un paisaje clásico de tonos morados](assets/7omm1.jpeg)
 
-<div align="center">
-
-**Desarrollo web · Ciberseguridad · Linux**
-
-Construyo aplicaciones web, exploro la seguridad de aplicaciones y experimento con interfaces de escritorio personalizadas para Linux.
-
-[GitHub](https://github.com/7omm1) · [Explorar repositorios](https://github.com/7omm1?tab=repositories)
-
-</div>
-
----
-
 ### Sobre mí
 
 <img align="right" width="280" alt="Ilustración de Apolo con una lira bajo el sol" src="assets/apolo.jpeg" />
