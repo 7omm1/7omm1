@@ -14,6 +14,8 @@ Construyo aplicaciones web, exploro la seguridad de aplicaciones y experimento c
 
 ### Sobre mí
 
+<img align="right" width="210" alt="Escultura clásica de Apolo del Belvedere" src="assets/apolo-belvedere.jpg" />
+
 ```js
 const perfil = {
   usuario: "7omm1",
@@ -28,6 +30,10 @@ Me interesa crear herramientas útiles y cuidar tanto lo que ocurre detrás de u
 - **Desarrollo web:** aplicaciones con Laravel y PHP, desde la lógica del servidor hasta los paneles de usuario.
 - **Seguridad:** exploración de vulnerabilidades y casos de estudio para entender mejor cómo proteger las aplicaciones.
 - **Linux y escritorio:** interfaces personalizadas con Hyprland, Quickshell y QML.
+
+<br clear="both" />
+
+<!-- Fotografía: Demetrios Karatassos, CC0. https://commons.wikimedia.org/wiki/File:Belvedere_Apollo_Frontal.jpg -->
 
 ---
 
