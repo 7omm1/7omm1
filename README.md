@@ -2,7 +2,7 @@
 
 ### Sobre mí
 
-<img align="right" width="280" alt="Ilustración de Apolo con una lira bajo el sol" src="assets/apolo.jpeg" />
+<img align="right" width="280" alt="Ilustración de Apolo con una lira bajo el sol" src="assets/7omm1.png" />
 
 ```js
 const perfil = {
