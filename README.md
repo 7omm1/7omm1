@@ -1,4 +1,4 @@
-![7omm1 — Desarrollo web, interfaces y Linux](assets/terminal-profile.svg)
+![7omm1 — Apolo en un paisaje clásico de tonos morados](assets/7omm1.jpeg)
 
 <div align="center">
 
