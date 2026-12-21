@@ -14,7 +14,7 @@ Construyo aplicaciones web, exploro la seguridad de aplicaciones y experimento c
 
 ### Sobre mí
 
-<img align="right" width="280" alt="Escultura clásica de Apolo del Belvedere" src="assets/apolo-belvedere.jpg" />
+<img align="right" width="280" alt="Ilustración de Apolo con una lira bajo el sol" src="assets/apolo.jpeg" />
 
 ```js
 const perfil = {
@@ -32,8 +32,6 @@ Me interesa crear herramientas útiles y cuidar tanto lo que ocurre detrás de u
 - **Linux y escritorio:** interfaces personalizadas con Hyprland, Quickshell y QML.
 
 <br clear="both" />
-
-<!-- Fotografía: Demetrios Karatassos, CC0. https://commons.wikimedia.org/wiki/File:Belvedere_Apollo_Frontal.jpg -->
 
 ---
 
