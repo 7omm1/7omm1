@@ -101,7 +101,7 @@ Puedes encontrar más código y proyectos en la pestaña de [repositorios](https
 <img height="170" alt="Estadísticas de GitHub de 7omm1" src="https://github-readme-stats.vercel.app/api?username=7omm1&show_icons=true&hide_border=true&bg_color=111827&title_color=34d399&text_color=cbd5e1&icon_color=34d399" />
 <img height="170" alt="Lenguajes más utilizados en los repositorios públicos de 7omm1" src="https://github-readme-stats.vercel.app/api/top-langs/?username=7omm1&layout=compact&hide_border=true&bg_color=111827&title_color=34d399&text_color=cbd5e1" />
 
-<img alt="Gráfico de actividad de GitHub de 7omm1" src="https://github-readme-activity-graph.vercel.app/graph?username=7omm1&bg_color=111827&color=34d399&line=34d399&point=cbd5e1&area=true&hide_border=true" />
+<img alt="Gráfico de actividad de GitHub de 7omm1" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=7omm1&amp;bg_color=111827&amp;color=34d399&amp;line=34d399&amp;point=cbd5e1&amp;area=true&amp;hide_border=true" />
 
 </div>
 
