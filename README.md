@@ -14,7 +14,7 @@ Construyo aplicaciones web, exploro la seguridad de aplicaciones y experimento c
 
 ### Sobre mí
 
-<img align="right" width="210" alt="Escultura clásica de Apolo del Belvedere" src="assets/apolo-belvedere.jpg" />
+<img align="right" width="280" alt="Escultura clásica de Apolo del Belvedere" src="assets/apolo-belvedere.jpg" />
 
 ```js
 const perfil = {
