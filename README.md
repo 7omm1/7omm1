@@ -2,8 +2,6 @@
 
 ### Sobre mí
 
-<img align="right" width="280" alt="Ilustración de Apolo con una lira bajo el sol" src="assets/7omm1.png" />
-
 ```js
 const perfil = {
   usuario: "7omm1",
@@ -18,8 +16,6 @@ Me interesa crear herramientas útiles y cuidar tanto lo que ocurre detrás de u
 - **Desarrollo web:** aplicaciones con Laravel y PHP, desde la lógica del servidor hasta los paneles de usuario.
 - **Seguridad:** exploración de vulnerabilidades, proxies defensivos y casos de estudio para entender mejor cómo proteger las aplicaciones.
 - **Linux y escritorio:** interfaces personalizadas con Hyprland, Quickshell y QML.
-
-<br clear="both" />
 
 ---
 
@@ -47,17 +43,6 @@ Me interesa crear herramientas útiles y cuidar tanto lo que ocurre detrás de u
 ![Git](https://img.shields.io/badge/Git-17111f?style=for-the-badge&logo=git&logoColor=c4b5d9)
 
 </div>
-
----
-
-### Lo que encontrarás aquí
-
-```text
-Aplicaciones web    Plataformas, paneles y herramientas
-Seguridad           Laboratorios y casos de estudio
-Linux               Configuraciones e interfaces de escritorio
-Experimentos        Ideas y proyectos en evolución
-```
 
 ---
 
