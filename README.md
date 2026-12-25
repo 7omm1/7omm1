@@ -8,7 +8,7 @@
 const perfil = {
   usuario: "7omm1",
   intereses: ["desarrollo web", "seguridad", "Linux"],
-  herramientas: ["Laravel", "PHP", "JavaScript", "QML"],
+  herramientas: ["Laravel", "PHP", "JavaScript", "QML", "Docker", "Caddy"],
   explorando: "interfaces, aplicaciones y entornos de escritorio"
 };
 ```
@@ -16,7 +16,7 @@ const perfil = {
 Me interesa crear herramientas útiles y cuidar tanto lo que ocurre detrás de una aplicación como la experiencia de quienes la usan.
 
 - **Desarrollo web:** aplicaciones con Laravel y PHP, desde la lógica del servidor hasta los paneles de usuario.
-- **Seguridad:** exploración de vulnerabilidades y casos de estudio para entender mejor cómo proteger las aplicaciones.
+- **Seguridad:** exploración de vulnerabilidades, proxies defensivos y casos de estudio para entender mejor cómo proteger las aplicaciones.
 - **Linux y escritorio:** interfaces personalizadas con Hyprland, Quickshell y QML.
 
 <br clear="both" />
@@ -32,6 +32,12 @@ Me interesa crear herramientas útiles y cuidar tanto lo que ocurre detrás de u
 ![PHP](https://img.shields.io/badge/PHP-17111f?style=for-the-badge&logo=php&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-17111f?style=for-the-badge&logo=laravel&logoColor=c4b5d9)
 ![JavaScript](https://img.shields.io/badge/JavaScript-17111f?style=for-the-badge&logo=javascript&logoColor=c4b5d9)
+
+**Seguridad e infraestructura**
+
+![Docker](https://img.shields.io/badge/Docker-17111f?style=for-the-badge&logo=docker&logoColor=c4b5d9)
+![Caddy](https://img.shields.io/badge/Caddy-17111f?style=for-the-badge&logo=caddy&logoColor=c4b5d9)
+![SQLite](https://img.shields.io/badge/SQLite-17111f?style=for-the-badge&logo=sqlite&logoColor=c4b5d9)
 
 **Escritorio y herramientas**
 
@@ -60,24 +66,24 @@ Experimentos        Ideas y proyectos en evolución
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>Quickshell Dots</h3>
-      <p>Un escritorio para Hyprland con barra, paneles, lanzador y tema de inicio de sesión.</p>
-      <p><strong>QML · Quickshell · Linux</strong></p>
-      <a href="https://github.com/7omm1/quickshell-dots">Ver proyecto →</a>
+      <h3>LureProxy</h3>
+      <p>Proxy inverso de seguridad con detección de rutas señuelo, panel en PHP y aislamiento de origen en Docker/Caddy.</p>
+      <p><strong>Caddy · PHP · SQLite · Docker</strong></p>
+      <a href="https://github.com/7omm1/LureProxy">Ver proyecto →</a>
     </td>
     <td width="50%" valign="top">
-      <h3>VoluntMatch</h3>
-      <p>Una plataforma de voluntariado con paneles para organizaciones, voluntarios y administración.</p>
-      <p><strong>PHP · Laravel</strong></p>
-      <a href="https://github.com/7omm1/voluntmatch">Ver proyecto →</a>
+      <h3>VoluntMatch / VMatch</h3>
+      <p>Plataforma de voluntariado con paneles de gestión (VoluntMatch) y su caso de estudio de seguridad / laboratorio de vulnerabilidades (VMatch).</p>
+      <p><strong>PHP · Laravel · Seguridad</strong></p>
+      <a href="https://github.com/7omm1/voluntmatch">VoluntMatch →</a> · <a href="https://github.com/7omm1/Vmatch">VMatch →</a>
     </td>
   </tr>
   <tr>
     <td colspan="2" valign="top">
-      <h3>VMatch</h3>
-      <p>Una plataforma de voluntariado acompañada de un caso de estudio de seguridad y un laboratorio de vulnerabilidades.</p>
-      <p><strong>PHP · Laravel · Seguridad</strong></p>
-      <a href="https://github.com/7omm1/Vmatch">Ver proyecto →</a>
+      <h3>Quickshell Dots</h3>
+      <p>Un escritorio para Hyprland con barra, paneles, lanzador y tema de inicio de sesión.</p>
+      <p><strong>QML · Quickshell · Linux</strong></p>
+      <a href="https://github.com/7omm1/quickshell-dots">Ver proyecto →</a>
     </td>
   </tr>
 </table>
