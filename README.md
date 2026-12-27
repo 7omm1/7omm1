@@ -1,4 +1,4 @@
-![7omm1 — Apolo en un paisaje clásico de tonos morados](assets/7omm1.png)
+![7omm1 — Apolo](assets/7omm1.png)
 
 ### Sobre mí
 
