@@ -1,4 +1,4 @@
-![7omm1 — Apolo](assets/7omm1.jpeg)
+![7omm1 — Apolo](assets/head.jpeg)
 
 ### Sobre mí
 
